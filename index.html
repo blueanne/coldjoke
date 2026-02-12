@@ -4,27 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>冷笑话生成器</title>
-  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>😂 冷笑话生成器</h1>
-      <p class="subtitle">慎点，会冷</p>
-    </header>
-
-    <main class="joke-card">
-      <p class="joke-text" id="jokeText">点击下方按钮，随机获取一个冷笑话</p>
-    </main>
-
-    <button class="joke-btn" id="jokeBtn">换一个笑话</button>
-    <div class="extra-btns">
-      <button class="crazy-btn" id="crazyBtn">一键发疯</button>
-    </div>
-  </div>
-  <button class="calm-btn calm-btn--fixed" id="calmBtn">冷静点</button>
-  <div id="floatingJokes"></div>
-
-  <script src="script.js"></script>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
